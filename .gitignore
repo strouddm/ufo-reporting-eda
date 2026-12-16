@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Data is downloaded separately (see data/README.md)
+data/*
+!data/README.md
