@@ -2,7 +2,7 @@
 
 ## Team Name: The Real X-Files
 
-### GitHub Repo: https://github.com/UC-Berkeley-I-School/200-FA25-EDA-UFO-REPORTING
+### GitHub Repo: https://github.com/strouddm/ufo-reporting-eda
 
 The primary dataset I plan to analyze is the NUFORC (New-Fork) Database, the National UFO Reporting Center (NUFORC) is the largest independent collection of UFO / UAP sightings available on the internet.  It can be found here [database](https://nuforc.org/databank).
 

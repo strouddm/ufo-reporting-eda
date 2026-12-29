@@ -2,8 +2,6 @@
 
 **How should I plan my next vacation to increase my chances of seeing a UFO / UAP?**
 
-Final project for **DATASCI 200: Introduction to Data Science Programming**, UC Berkeley MIDS (Fall 2025). David Stroud.
-
 📓 [Notebook](ufo_sightings_eda.ipynb) · 📊 [Presentation](reports/presentation.pdf)
 
 ---
@@ -90,5 +88,7 @@ Then download the data (see [data/README.md](data/README.md)) and open `ufo_sigh
 Built with Python, pandas, matplotlib and seaborn.
 
 ---
+
+By David Stroud. This began as a graduate course project in fall 2025.
 
 *This README was drafted with AI assistance from my original notebook, presentation and analysis.*
